@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>M Line Trucking LLC — Refrigerated, Flatbed & Dry Van Freight</title>
+  <meta name="description" content="M Line Trucking LLC provides nationwide refrigerated (reefer), flatbed, and dry van trucking with 24/7 dispatch, safety-first operations, and on-time delivery." />
+  <link rel="preload" as="image" href="ChatGPT%20Image%20Aug%2031%2C%202025%2C%2004_50_11%20PM.png" imagesrcset="ChatGPT%20Image%20Aug%2031%2C%202025%2C%2004_50_11%20PM.png" imagesizes="(min-width:1280px) 1280px, 100vw">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html,body{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji"}
+    .glass{background:rgba(255,255,255,.09);backdrop-filter:saturate(180%) blur(14px)}
+    .shine{position:relative;overflow:hidden}
+    .shine:after{content:"";position:absolute;inset:-150% -50%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.18),transparent);transform:rotate(10deg);}
+    .chip{border:1px solid rgba(255,255,255,.1)}
+  .ticker{overflow:hidden;position:relative}
+    .ticker__track{display:flex;align-items:center;gap:3rem;width:max-content;animation:ticker 25s linear infinite}
+    .ticker__item{display:flex;flex-direction:column;align-items:center;min-width:14rem}
+    @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    html{scroll-behavior:smooth}
+  .anchor{scroll-margin-top:6rem}
+.ticker:hover .ticker__track{animation-play-state:paused}
+@media (prefers-reduced-motion: reduce){.ticker__track{animation:none;transform:none}}
+.ticker:before,.ticker:after{content:"";position:absolute;top:0;bottom:0;width:48px;pointer-events:none}
+.ticker:before{left:0;background:linear-gradient(to right,rgba(255,255,255,1),rgba(255,255,255,0))}
+.ticker:after{right:0;background:linear-gradient(to left,rgba(255,255,255,1),rgba(255,255,255,0))}
+.nav a[aria-current="true"]{position:relative;color:#0f172a}
+.nav a[aria-current="true"]::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-8px;height:2px;width:24px;background:rgb(34,211,238);border-radius:9999px}
+.ticker.ticker--dark:before{left:0;background:linear-gradient(to right,rgba(15,23,42,1),rgba(15,23,42,0))}
+.ticker.ticker--dark:after{right:0;background:linear-gradient(to left,rgba(15,23,42,1),rgba(15,23,42,0))}
+.ticker--dark .ticker__track{color:#fff}
+.ticker--dark .ticker__item .text-sm{color:rgb(203 213 225)}
+.hover-lift{transition:transform .2s ease, box-shadow .2s ease}
+.hover-lift:hover{transform:translateY(-2px); box-shadow:0 10px 20px rgba(2,6,23,.08)}
+
+</style>
+  <!-- EmailJS SDK (optional if you choose EmailJS mode) -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body class="bg-white text-slate-900 selection:bg-cyan-200/60">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:bg-white focus:text-slate-900 focus:px-3 focus:py-2 focus:rounded-md">Skip to content</a>
+  <!-- Top Bar -->
+  <div class="bg-slate-900 text-white text-xs">
+    <div class="mx-auto max-w-7xl px-4 py-2 flex items-center justify-between">
+      <p class="opacity-80">Asset‑Based Carrier • Reefer • Flatbed • Dry Van</p>
+      <a href="tel:6148054311" class="inline-flex items-center gap-2 font-medium hover:opacity-90">
+        <span class="hidden sm:inline">24/7 Control Tower</span>
+        <span class="px-2 py-1 rounded-md bg-cyan-500/15 text-cyan-400 ring-1 ring-cyan-500/20">Call: 614-805-4311</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="grid h-16 items-center grid-cols-[auto_1fr_auto] gap-4">
+        <a class="flex items-center gap-2" href="index.html">
+          <img src="mline_logo.png" alt="M Line Trucking logo" class="h-8 w-auto"/>
+          <span class="font-extrabold tracking-tight text-slate-900">M Line Trucking</span>
+        </a>
+        <nav class="nav hidden md:flex items-center justify-center gap-6 text-sm font-medium min-w-0">
+          <a href="solutions.html" class="hover:text-slate-900 text-slate-600">Solutions</a>
+          <a href="shippers.html" class="hover:text-slate-900 text-slate-600">Shippers</a>
+          <a href="drivers.html" class="hover:text-slate-900 text-slate-600">Drivers</a>
+          <a href="#about" class="hover:text-slate-900 text-slate-600">About</a>
+        </nav>
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contact" class="px-4 py-2 rounded-lg ring-1 ring-slate-300 hover:ring-slate-400">Contact</a>
+        </div>
+        <button id="menuBtn" class="md:hidden p-2 rounded-lg ring-1 ring-slate-300" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <nav class="px-4 py-3 grid gap-2 text-sm">
+        <a href="solutions.html" class="py-2">Solutions</a>
+        <a href="shippers.html" class="py-2">Shippers</a>
+        <a href="drivers.html" class="py-2">Drivers</a>
+        <a href="#about" class="py-2">About</a>
+        <a href="#contact" class="py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="main" class="relative overflow-hidden bg-slate-900 text-white">
+    <div class="absolute inset-0 -z-10" aria-hidden>
+      <img src="ChatGPT%20Image%20Aug%2031%2C%202025%2C%2004_50_11%20PM.png" alt="M Line Trucking tractor trailer on highway" class="h-full w-full object-cover" sizes="(min-width:1280px) 1280px, 100vw"/>
+      <div class="absolute inset-0 bg-slate-900/60"></div>
+      <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/50 to-transparent"></div>
+    </div>
+    <div class="mx-auto max-w-7xl px-4 py-24 sm:py-28 relative">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 chip rounded-full px-3 py-1 text-xs text-slate-200 mb-4">
+          <span class="h-2 w-2 rounded-full bg-cyan-400"></span> 24/7/365 Control Tower
+        </div>
+        <h1 class="text-4xl sm:text-6xl font-extrabold leading-tight tracking-tight">Reefer • Flatbed • Dry Van — Nationwide</h1>
+        <p class="mt-5 text-lg text-slate-200 max-w-xl">M Line Trucking LLC specializes in temperature‑controlled, open‑deck, and dry van freight. Safety‑first drivers, modern equipment, and 24/7 dispatch keep your loads on schedule.</p>
+        <div class="mt-8 flex items-center gap-3">
+          <a href="#quote" class="px-5 py-3 rounded-xl bg-cyan-400 text-slate-900 font-semibold hover:opacity-90">Get a Quote</a>
+          <a href="#contact-form" data-dispatch class="px-5 py-3 rounded-xl bg-white/10 ring-1 ring-white/15 hover:bg-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/40">Talk to Dispatch Now</a>
+        </div>
+        <div class="mt-6 sm:mt-8 flex items-center gap-5 text-[11px] sm:text-xs text-slate-300">
+          <div class="flex items-center gap-2"><span class="h-2 w-2 bg-emerald-400 rounded-full"></span> Real‑time GPS</div>
+          <div class="flex items-center gap-2"><span class="h-2 w-2 bg-emerald-400 rounded-full"></span> 24/7 Support</div>
+          <div class="flex items-center gap-2"><span class="h-2 w-2 bg-emerald-400 rounded-full"></span> Smart Documents</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KPIs / Metrics (ticker) -->
+  <section class="bg-slate-900 text-white">
+    <div class="ticker ticker--dark py-3">
+      <div class="ticker__track">
+        <div class="ticker__item"><div class="text-3xl font-extrabold">99.2%</div><div class="text-sm text-slate-600">On‑Time Performance</div></div>
+        <div class="ticker__item"><div class="text-3xl font-extrabold">24/7</div><div class="text-sm text-slate-600">Live Dispatch</div></div>
+        <div class="ticker__item"><div class="text-3xl font-extrabold">15 min</div><div class="text-sm text-slate-600">Avg Quote Response</div></div>
+        <div class="ticker__item"><div class="text-3xl font-extrabold">48</div><div class="text-sm text-slate-600">States Covered</div></div>
+        <div class="ticker__item"><div class="text-3xl font-extrabold">99.2%</div><div class="text-sm text-slate-600">On‑Time Performance</div></div>
+        <div class="ticker__item"><div class="text-3xl font-extrabold">24/7</div><div class="text-sm text-slate-600">Live Dispatch</div></div>
+        <div class="ticker__item"><div class="text-3xl font-extrabold">15 min</div><div class="text-sm text-slate-600">Avg Quote Response</div></div>
+        <div class="ticker__item"><div class="text-3xl font-extrabold">48</div><div class="text-sm text-slate-600">States Covered</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions -->
+
+  <!-- Portal CTA -->
+  <!-- Customer Care -->
+  <section id="portal" class="anchor py-12">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="rounded-2xl ring-1 ring-slate-200 bg-white p-6 hover:shadow-lg transition">
+        <div class="text-sm uppercase tracking-wide text-slate-500">Customer Care</div>
+        <div class="text-xl font-semibold">Need tracking, documents, or invoices?</div>
+        <p class="mt-1 text-sm text-slate-600">Our 24/7 dispatch team can provide live updates and send BOL/POD on request. Shipper portal coming soon.</p>
+        <div class="mt-3 text-sm text-slate-700">Phone: <a href="tel:6148054311" class="underline">614-805-4311</a> • Email: <a href="mailto:mlineohio@gmail.com" class="underline">mlineohio@gmail.com</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coverage / Where We Go -->
+
+  <!-- About (page-style) -->
+  <section id="about" class="anchor py-24 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 grid md:grid-cols-3 gap-10 items-start">
+      <div class="md:col-span-2">
+        <p class="text-cyan-600 font-semibold">About Us</p>
+        <h2 class="text-3xl sm:text-4xl font-bold">Built on Reliability, Safety & Service</h2>
+        <p class="mt-4 text-slate-700">M Line Trucking LLC is an asset‑based carrier focused on refrigerated, flatbed, and dry van freight. We combine a safety‑first culture with responsive dispatch and modern equipment to keep your loads moving on schedule.</p>
+        <p class="mt-4 text-slate-700">From fresh and frozen food to steel and retail, our team brings experience, communication, and care to every shipment. We prioritize transparent tracking, clean paperwork, and proactive problem‑solving.</p>
+        <div class="mt-6 grid sm:grid-cols-2 gap-3 text-sm">
+          <div class="p-4 rounded-xl ring-1 ring-slate-200 bg-white hover:shadow-lg hover-lift transition"><div class="font-semibold">24/7/365 Dispatch</div><p class="text-slate-600 mt-2">Single point of contact who knows your lanes and receivers.</p></div>
+          <div class="p-4 rounded-xl ring-1 ring-slate-200 bg-white hover:shadow-lg hover-lift transition"><div class="font-semibold">Safety & Compliance</div><p class="text-slate-600 mt-2">ELD, preventative maintenance, and securement best practices.</p></div>
+        </div>
+        <div class="mt-8">
+          <a href="about.html" class="px-5 py-3 rounded-xl bg-slate-900 text-white">Learn more about us</a>
+        </div>
+      </div>
+      <aside class="space-y-6">
+        <div class="rounded-2xl ring-1 ring-slate-200 bg-white p-6 hover:shadow-lg transition">
+          <h3 class="font-semibold text-lg">Quick Facts</h3>
+          <ul class="mt-3 text-sm text-slate-700 space-y-2">
+            <li>• Asset‑based with partner capacity</li>
+            <li>• Reefer, flatbed, dry van</li>
+            <li>• Nationwide coverage</li>
+            <li>• Live GPS + docs on request</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="how-we-work" class="anchor py-20">
+    <div class="mx-auto max-w-7xl px-4">
+      <p class="text-cyan-600 font-semibold">How We Work</p>
+      <h2 class="text-3xl sm:text-4xl font-bold">Simple, reliable, and proactive</h2>
+      <div class="mt-8 grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl ring-1 ring-slate-200 bg-white hover:shadow-lg transition">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Step 01</div>
+          <div class="mt-1 font-semibold">Share Your Load</div>
+          <p class="mt-2 text-sm text-slate-600">Origin/destination, pickup window, equipment (reefer/flatbed/dry van), and special requirements.</p>
+        </div>
+        <div class="p-6 rounded-2xl ring-1 ring-slate-200 bg-white hover:shadow-lg transition">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Step 02</div>
+          <div class="mt-1 font-semibold">Plan & Confirm</div>
+          <p class="mt-2 text-sm text-slate-600">We lock appointments, prep equipment (pre‑cool if reefer), and assign a dedicated dispatcher.</p>
+        </div>
+        <div class="p-6 rounded-2xl ring-1 ring-slate-200 bg-white hover:shadow-lg transition">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Step 03</div>
+          <div class="mt-1 font-semibold">In‑Transit Updates</div>
+          <p class="mt-2 text-sm text-slate-600">Live GPS, proactive exception alerts, and clear check‑ins at PU/AR/DEL milestones.</p>
+        </div>
+        <div class="p-6 rounded-2xl ring-1 ring-slate-200 bg-white hover:shadow-lg transition">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Step 04</div>
+          <div class="mt-1 font-semibold">Delivery & Docs</div>
+          <p class="mt-2 text-sm text-slate-600">Signed POD/BOL and receipts sent promptly; invoice and lane review upon request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="anchor py-20 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4">
+      <p class="text-cyan-600 font-semibold">FAQ</p>
+      <h2 class="text-3xl sm:text-4xl font-bold">Frequently Asked Questions</h2>
+
+      <!-- Previous/Original style: single stacked accordion with dividers -->
+      <div class="mt-6 rounded-2xl ring-1 ring-slate-200 bg-white overflow-hidden">
+        <div class="divide-y divide-slate-200">
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer px-6 py-4">
+              <span class="font-medium">What lanes do you run?</span>
+              <svg class="h-5 w-5 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="px-6 pb-5 text-sm text-slate-600">Nationwide 48‑state coverage with a strong Midwest–East focus. Dedicated lanes available on request.</div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer px-6 py-4">
+              <span class="font-medium">What equipment do you operate?</span>
+              <svg class="h-5 w-5 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="px-6 pb-5 text-sm text-slate-600">53′ reefers (on‑temp monitoring), 48′/53′ flatbeds & step‑decks (tarps/chains), and 53′ dry vans with drop options.</div>
+          </details>
+
+          <details class="group">
+            <summary class="flex items-center justify-between cursor-pointer px-6 py-4">
+              <span class="font-medium">Do you provide 24/7 support?</span>
+              <svg class="h-5 w-5 text-slate-500 transition group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="px-6 pb-5 text-sm text-slate-600">Yes — our dispatch desk is staffed 24/7/365 for quotes, tracking, and issue escalation.</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section id="quote" class="anchor py-20">
+    <div class="mx-auto max-w-3xl px-4 text-center">
+      <h2 class="text-3xl sm:text-4xl font-extrabold">Ready to Move What Matters?</h2>
+      <p class="mt-3 text-slate-600">Tell us about your shipment and we’ll reply quickly with options and pricing.</p>
+      <a href="#contact" class="mt-6 inline-flex px-6 py-3 rounded-xl bg-cyan-400 text-slate-900 font-semibold">Request a Quote</a>
+    </div>
+  </section>
+
+  <!-- Certifications / Memberships -->
+  <section id="certifications" class="anchor py-10 border-y border-slate-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 grid grid-cols-2 sm:grid-cols-4 gap-8 items-center text-center">
+      <div class="text-slate-500 text-sm">FMCSA Compliant</div>
+      <div class="text-slate-500 text-sm">Insured & Bonded</div>
+      <div class="text-slate-500 text-sm">SmartWay (Planned)</div>
+      <div class="text-slate-500 text-sm">USDOT / MC Ready</div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section id="newsletter" class="anchor py-16">
+    <div class="mx-auto max-w-3xl px-4 text-center">
+      <p class="text-cyan-600 font-semibold">Stay in the Loop</p>
+      <h2 class="text-3xl sm:text-4xl font-bold">Shipper Tips & Lane Updates</h2>
+      <p class="mt-2 text-slate-600">Short, practical emails on equipment, lanes, and risk management. No spam.</p>
+      <form id="newsletter-form" class="mt-6 grid sm:grid-cols-[1fr_auto] gap-3 max-w-xl mx-auto">
+        <input type="email" required placeholder="your@email.com" class="px-3 py-3 rounded-xl ring-1 ring-slate-300 focus:outline-none focus:ring-slate-500">
+        <button class="px-5 py-3 rounded-xl bg-slate-900 text-white">Subscribe</button>
+      </form>
+      <div id="newsletter-status" class="mt-2 text-sm text-slate-600"></div>
+      <p class="mt-3 text-xs text-slate-500">By subscribing, you agree to our privacy policy.</p>
+    </div>
+  </section>
+
+
+<section id="contact" class="anchor py-20 bg-slate-900 text-white">
+    <div class="mx-auto max-w-7xl px-4 grid lg:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-bold">Contact Us</h2>
+        <p class="mt-2 text-slate-300">Prefer email? <a class="underline" href="mailto:mlineohio@gmail.com">mlineohio@gmail.com</a> • Phone: 614-805-4311</p>
+        <div class="mt-6 grid gap-3 text-sm">
+          <div class="p-4 rounded-xl glass ring-1 ring-white/10 hover:shadow-lg transition">HQ: 257 Main St Suite 103, Wadsworth, OH 44281 (example)</div>
+          <div class="p-4 rounded-xl glass ring-1 ring-white/10 hover:shadow-lg transition">Hours: 24/7/365 • After‑hours escalation available</div>
+          <div class="p-4 rounded-xl glass ring-1 ring-white/10 hover:shadow-lg transition">Carrier Partners: <a class="underline" href="#">Onboard here</a></div>
+        </div>
+      </div>
+      <form id="contact-form" action="" method="POST" class="bg-white text-slate-900 rounded-2xl p-6 ring-1 ring-slate-200 grid gap-4" novalidate data-emailjs-public-key="" data-emailjs-service-id="" data-emailjs-template-id="">
+        <!-- Honeypot (spam protection) -->
+        <input type="text" name="website" class="hidden" tabindex="-1" autocomplete="off" />
+
+        <input type="hidden" name="send_via" value="emailjs">
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <label class="grid gap-1 text-sm">First Name
+            <input name="first_name" required class="mt-1 px-3 py-2 rounded-lg ring-1 ring-slate-300 focus:outline-none focus:ring-slate-500" placeholder="Jane"/>
+          </label>
+          <label class="grid gap-1 text-sm">Last Name
+            <input name="last_name" required class="mt-1 px-3 py-2 rounded-lg ring-1 ring-slate-300 focus:outline-none focus:ring-slate-500" placeholder="Doe"/>
+          </label>
+        </div>
+        <label class="grid gap-1 text-sm">Company
+          <input name="company" class="mt-1 px-3 py-2 rounded-lg ring-1 ring-slate-300 focus:outline-none focus:ring-slate-500" placeholder="Acme Manufacturing"/>
+        </label>
+        <label class="grid gap-1 text-sm">Email
+          <input name="email" type="email" required class="mt-1 px-3 py-2 rounded-lg ring-1 ring-slate-300 focus:outline-none focus:ring-slate-500" placeholder="jane@example.com"/>
+        </label>
+        <label class="grid gap-1 text-sm">How can we help?
+          <textarea name="message" required class="mt-1 px-3 py-2 rounded-lg ring-1 ring-slate-300 focus:outline-none focus:ring-slate-500" rows="4" placeholder="Truckload from Dallas to Atlanta, Friday 10am pickup…"></textarea>
+        </label>
+        <div class="flex items-center justify-between gap-4">
+          <button id="contact-submit" class="mt-2 px-5 py-3 rounded-xl bg-slate-900 text-white">Send Message</button>
+          <span id="form-status" class="text-sm text-slate-600"></span>
+        </div>
+        <input type="hidden" name="_subject" value="Website Contact – M Line Trucking" />
+      </form>
+    </div>
+  </section>
+<script>
+(function(){
+  var phone = '+13803837621';
+  document.querySelectorAll('a[data-dispatch]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var isPhone = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || window.matchMedia('(max-width: 767px)').matches;
+      e.preventDefault();
+      if (isPhone) {
+        window.location.href = 'tel:' + phone.replace(/[^+0-9]/g,'');
+      } else {
+        var el = document.querySelector('#contact-form');
+        if (el) { el.scrollIntoView({behavior:'smooth', block:'start'}); }
+      }
+    });
+  });
+})();
+</script>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200">
+    <div class="mx-auto max-w-7xl px-4 py-12 grid sm:grid-cols-2 gap-8 text-sm">
+      <div>
+        <div class="font-semibold mb-2">Solutions</div>
+        <ul class="space-y-2 text-slate-600">
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="shippers.html">Shippers</a></li>
+          <li><a href="drivers.html">Drivers</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold mb-2">Company</div>
+        <ul class="space-y-2 text-slate-600">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-slate-200 py-6 text-center text-xs text-slate-500">© <span id="year"></span> M Line Trucking. All rights reserved.</div>
+    <div class="pb-8">
+      <div class="mx-auto max-w-7xl px-4 flex justify-center gap-3 text-slate-600">
+        <a href="#" aria-label="LinkedIn" class="p-2 rounded-md ring-1 ring-slate-200 hover:bg-slate-50">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2c-1.1 0-2 .9-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook" class="p-2 rounded-md ring-1 ring-slate-200 hover:bg-slate-50">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="X / Twitter" class="p-2 rounded-md ring-1 ring-slate-200 hover:bg-slate-50">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4L4 20"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" class="p-2 rounded-md ring-1 ring-slate-200 hover:bg-slate-50">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4" ry="4"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="YouTube" class="p-2 rounded-md ring-1 ring-slate-200 hover:bg-slate-50">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10,9 16,12 10,15"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+(function(){
+  // Contact form (EmailJS optional)
+  const cf = document.getElementById('contact-form');
+  if (cf) {
+    const hp = cf.querySelector('[name="website"]');
+    const pub = cf.dataset.emailjsPublicKey;
+    const srv = cf.dataset.emailjsServiceId;
+    const tmpl = cf.dataset.emailjsTemplateId;
+    const status = document.getElementById('form-status');
+    const btn = document.getElementById('contact-submit');
+    const configured = pub && srv && tmpl && window.emailjs;
+    if (configured) { emailjs.init(pub); }
+    cf.addEventListener('submit', async (e)=>{
+      if (hp && hp.value) return; // honeypot
+      e.preventDefault();
+      if (btn) btn.disabled = true;
+      if (status) status.textContent = configured ? 'Sending...' : 'Form not configured. Email mlineohio@gmail.com or call 614-805-4311.';
+      if (!configured) { if (btn) btn.disabled = false; return; }
+      try {
+        await emailjs.sendForm(srv, tmpl, cf);
+        if (status) status.textContent = "Thanks! We'll get back to you shortly.";
+        cf.reset();
+      } catch(err){
+        console.error(err);
+        if (status) status.textContent = 'Error sending. Please email mlineohio@gmail.com.';
+      } finally {
+        if (btn) btn.disabled = false;
+      }
+    });
+  }
+  // Newsletter (stub)
+  const nf = document.getElementById('newsletter-form');
+  if (nf) {
+    nf.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const ns = document.getElementById('newsletter-status');
+      if (ns) ns.textContent = "Thanks! You're on the list.";
+      nf.reset();
+    });
+  }
+})();
+// Mobile menu toggle (accessible)
+(function(){
+  const mb = document.getElementById('menuBtn');
+  const mm = document.getElementById('mobileMenu');
+  if (mb && mm) {
+    mb.addEventListener('click', ()=>{
+      const expanded = mb.getAttribute('aria-expanded') === 'true';
+      mb.setAttribute('aria-expanded', (!expanded).toString());
+      mm.classList.toggle('hidden');
+    });
+  }
+})();
+// Set footer year
+(function(){ const y=document.getElementById('year'); if(y) y.textContent=new Date().getFullYear(); })();
+</script>
+</body>
+</html>
